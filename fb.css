@@ -1,0 +1,100 @@
+#image{
+    height: 106px;
+    width: 520px;
+    margin-left: 73px;
+}
+#heading{
+    height: 84px;
+    margin-top: 0%;
+    font-family: SFProDisplay-Regular,Helvetica,Arial,sans-serif;
+    font-size: 28px;
+    font-weight: lighter;
+    margin-left: 205px;
+    
+}
+#first{ 
+    height: 100vh;
+    width: 50%;
+    margin-top: 10%;
+   
+
+
+    
+}
+#section1{
+    background-color: #f2f4f7;
+    display: flex;
+
+}
+#div1{
+    height: 100vh;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    
+    
+}
+.text1{
+    height: 50px;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 20px;
+    
+    
+    
+}
+#form{
+  gap: 20px;
+   
+}
+#box{
+    height: 300px;
+    width: 50%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 5px 5px 15px 0 rgba(0, 0, 0, 0.3);
+margin-left: 48px;
+
+    
+}
+#button{
+    height: 48px;
+    width: 100%;
+    background-color: #0866FF;
+    font-size: 20PX;
+    color: #f2f4f7;
+    font-weight: bold;
+    margin-top: 10PX;
+    border: none;
+    
+}
+#heading2{
+    color:#0866FF;
+    font-size: 16px;
+    font-weight: lighter;
+    margin-left: 137px;
+    border: none;
+}
+#hr1{
+    width: 100%;
+}
+#button2{
+    height: 48px;
+    background-color: #42b72a;
+    color:white;
+    width: 50%;
+    margin-left: 94px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+#lastheading{
+    font-size: 15px;
+    margin-top: 68px;
+    margin-left: 18px;
+    font-family: SFProDisplay-Regular,Helvetica,Arial,sans-serif;
+    color: black;
+
+
+}
